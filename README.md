@@ -526,7 +526,8 @@ Output:
 5 items: Rp79000
 ```
 
-> 📷 *(screenshot)*
+> <img width="194" height="65" alt="Screenshot 2026-12-14 232042" src="https://github.com/user-attachments/assets/8dcbd73a-b827-4db8-b9ce-0ef63ad39622" />
+
 
 ---
 
@@ -571,14 +572,10 @@ public class CuboidCalculator05 {
 }
 ```
 
-**Validation (length 4, width 3, height 5):**
+**Validation:**
 
-```
-The area of the rectangle is 12
-The volume of the cuboid is 60
-```
+> <img width="254" height="124" alt="Screenshot 2026-12-14 232353" src="https://github.com/user-attachments/assets/acd1b48b-7e98-4100-a3fb-65f0169c6069" />
 
-> 📷 *(screenshot)*
 
 #### Questions
 
@@ -645,15 +642,12 @@ Test with 3 cuboids:
 
 Comparison: the **version with functions** is more concise because the formula is written once and called for each cuboid, whereas without functions the same formulas must be copied for every cuboid. It is also easier to fix: if a formula is wrong, we correct it in **one function** and all calls are fixed automatically; without functions, every copy must be found and edited, and it is easy to miss one.
 
-> 📷 *(screenshot)*
 
 ---
 
 ## 3: TUGAS (ASSIGNMENT)
 
 ### Tugas 1 - Solid Geometry (Odd attendance number -> `CylinderCone05`)
-
-**Source code:** [CylinderCone05.java](Jobsheet12/CylinderCone05.java)
 
 ```java
 import java.util.Scanner;
@@ -716,17 +710,12 @@ public class CylinderCone05 {
 }
 ```
 
-Function calls: `cylinderVolume` calls `circleArea`, and `coneVolume` calls `cylinderVolume`.
+> <img width="329" height="123" alt="Screenshot 2026-12-14 232739" src="https://github.com/user-attachments/assets/10b471b2-9104-4f2e-9bfe-e22dc0070272" />
 
-**Test (r = 7, h = 10):** cylinder volume = `1539.38`, cylinder surface area = `747.70`, cone volume = `513.13`.
-
-> 📷 *(screenshot)*
 
 ---
 
 ### Tugas 2 - Waste Bank (`WasteBank05`)
-
-**Source code:** [WasteBank05.java](Jobsheet12/WasteBank05.java)
 
 ```java
 import java.util.Scanner;
@@ -797,13 +786,12 @@ public class WasteBank05 {
 
 **Test (n = 3; 12.5, 20, 8):** balance = Rp37,500 / Rp60,000 / Rp24,000; total = 40.50 kg; top depositor = Customer 2 (20.00 kg).
 
-> 📷 *(screenshot)*
+> <img width="339" height="118" alt="Screenshot 2026-12-14 233035" src="https://github.com/user-attachments/assets/197e85eb-4306-4974-a217-c1c1fe6d41a9" />
+
 
 ---
 
 ### Tugas 3a - Laundry Summary (`LaundrySummary05`)
-
-**Source code:** [LaundrySummary05.java](Jobsheet12/LaundrySummary05.java)
 
 ```java
 import java.util.Scanner;
@@ -907,23 +895,13 @@ public class LaundrySummary05 {
 }
 ```
 
-**Expected result with the data from the question:**
+> <img width="290" height="155" alt="Screenshot 2026-12-14 233334" src="https://github.com/user-attachments/assets/bfd141ed-abcf-4a28-930a-8c51b40744c2" />
 
-| Item | Result |
-|---|---|
-| Total per service | Wash & Dry = 100 kg, Wash & Iron = 140 kg, Iron Only = 48 kg, Express = 34 kg |
-| Highest service | Wash & Iron (140 kg) |
-| Busiest day | Sat (82 kg) |
-| Income | Rp600,000 / Rp1,120,000 / Rp240,000 / Rp408,000 |
-| Total income | Rp2,368,000 |
-
-> 📷 *(screenshot)*
 
 ---
 
 ### Tugas 3b - Laundry Summary with Dynamic Size
 
-**Source code:** [LaundrySummaryDynamic05.java](Jobsheet12/LaundrySummaryDynamic05.java)
 
 All functions from 3a stay the same, because they already use `data.length` and `data[i].length` instead of fixed numbers (4 and 6). Only `main` changes:
 
@@ -972,7 +950,8 @@ public static void main(String[] args) {
 
 Key changes: the arrays and the 2D array are created **after** the sizes are read from the user, the days are generated as `Day 1`, `Day 2`, ..., and all calculation functions loop based on array length.
 
-> 📷 *(screenshot)*
+> <img width="325" height="134" alt="Screenshot 2026-12-14 233936" src="https://github.com/user-attachments/assets/a3a3e0fc-ec26-4058-a976-852d7d2a3d99" />
+
 
 ---
 
