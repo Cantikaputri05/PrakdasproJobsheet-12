@@ -784,8 +784,6 @@ public class WasteBank05 {
 }
 ```
 
-**Test (n = 3; 12.5, 20, 8):** balance = Rp37,500 / Rp60,000 / Rp24,000; total = 40.50 kg; top depositor = Customer 2 (20.00 kg).
-
 > <img width="339" height="118" alt="Screenshot 2026-12-14 233035" src="https://github.com/user-attachments/assets/197e85eb-4306-4974-a217-c1c1fe6d41a9" />
 
 
@@ -902,9 +900,6 @@ public class LaundrySummary05 {
 
 ### Tugas 3b - Laundry Summary with Dynamic Size
 
-
-All functions from 3a stay the same, because they already use `data.length` and `data[i].length` instead of fixed numbers (4 and 6). Only `main` changes:
-
 ```java
 public static void main(String[] args) {
     System.out.print("Enter the number of services: ");
@@ -947,8 +942,6 @@ public static void main(String[] args) {
     sc.close();
 }
 ```
-
-Key changes: the arrays and the 2D array are created **after** the sizes are read from the user, the days are generated as `Day 1`, `Day 2`, ..., and all calculation functions loop based on array length.
 
 > <img width="325" height="134" alt="Screenshot 2026-12-14 233936" src="https://github.com/user-attachments/assets/a3a3e0fc-ec26-4058-a976-852d7d2a3d99" />
 
